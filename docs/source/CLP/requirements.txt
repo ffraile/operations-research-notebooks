@@ -1,4 +1,4 @@
 numpy
 pandas
 matplotlib
-pulp
+pulp[cbc]>=4
