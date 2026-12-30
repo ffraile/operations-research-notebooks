@@ -20,8 +20,8 @@ This section contains some basic tutorials:
     Decision Trees </Decision Theory/tutorials/Decision Trees>
     Decision Trees and machine learning </Decision Theory/tutorials/Decision_trees_in_machine_learning>
     Decision Trees with SciKit Learn </Decision Theory/tutorials/Decision_trees_machine_learning_with_SKLearn>
-    Introduction to Game Theory </Game Theory/tutorials/GT Intro>
-    Equilibrium </Game Theory/tutorials/Collaboration and Game Equilibrium>
+    Introduction to Game Theory </Decision Theory/tutorials/GT Intro>
+    Equilibrium </Decision Theory/tutorials/Collaboration and Game Equilibrium>
 
 Decision Theory Exercises
 __________
@@ -108,3 +108,15 @@ In this section you have the solution to the different exercises.
     Playing Bluff (Normal) </Decision Theory/solved/Playing a game>
     The Squid Game (Normal) </Decision Theory/solved/The Squid Game>
     Strategies for Political Campaigns (Normal) </Decision Theory/solved/Strategies for Political Campaigns>
+
+Review sheet
+____________
+This section contains a summary of the chapter to prepare for the exam: what you should be able to do, the key formulas, and the most common mistakes.
+
+.. toctree::
+    :maxdepth: 2
+    :caption: Contents:
+    :glob:
+    :titlesonly:
+
+    Review sheet </Decision Theory/tutorials/Decision and Game Theory Review Sheet>

@@ -98,3 +98,15 @@ This section contains Python library tutorials:
 
     MIP with Python </MIP/tutorials/PuLP and Python MIP Tutorial>
     Networkx Tutorial </MIP/tutorials/Networkx Tutorial>
+
+Review sheet
+____________
+This section contains a summary of the chapter to prepare for the exam: what you should be able to do, the key formulas, and the most common mistakes.
+
+.. toctree::
+    :maxdepth: 2
+    :caption: Contents:
+    :glob:
+    :titlesonly:
+
+    Review sheet </MIP/tutorials/MIP Review Sheet>
