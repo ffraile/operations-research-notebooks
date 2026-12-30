@@ -64,3 +64,15 @@ In this section you have the solution to the different exercises.
     Production Mix of Pharma (normal) </NLP/solved/Production Mix of Pharma>
     Optimising the design of headphones (normal) </NLP/solved/Banshee limited>
     Mathematical Nirvana (normal) </NLP/solved/Mathematical Nirvana>
+
+Review sheet
+____________
+This section contains a summary of the chapter to prepare for the exam: what you should be able to do, the key formulas, and the most common mistakes.
+
+.. toctree::
+    :maxdepth: 2
+    :caption: Contents:
+    :glob:
+    :titlesonly:
+
+    Review sheet </NLP/tutorials/NLP Review Sheet>

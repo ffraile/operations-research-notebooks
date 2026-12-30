@@ -108,3 +108,15 @@ In this section you have the solution to the different exercises.
     Playing Bluff (Normal) </Decision Theory/solved/Playing a game>
     The Squid Game (Normal) </Decision Theory/solved/The Squid Game>
     Strategies for Political Campaigns (Normal) </Decision Theory/solved/Strategies for Political Campaigns>
+
+Review sheet
+____________
+This section contains a summary of the chapter to prepare for the exam: what you should be able to do, the key formulas, and the most common mistakes.
+
+.. toctree::
+    :maxdepth: 2
+    :caption: Contents:
+    :glob:
+    :titlesonly:
+
+    Review sheet </Decision Theory/tutorials/Decision and Game Theory Review Sheet>

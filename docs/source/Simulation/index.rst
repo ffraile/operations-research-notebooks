@@ -76,3 +76,15 @@ In this section you have the solution to the different exercises.
     Replacing a car (Normal modeling exercise) </Simulation/Solved/Replacing a car (Solved)>
     Machine Control System (Hard modeling exercise) </Simulation/Solved/Machine Control System (Solved)>
     Computer virus threat management (normal modeling exercise) </Simulation/Solved/Computer virus threat management>
+
+Review sheet
+____________
+This section contains a summary of the chapter to prepare for the exam: what you should be able to do, the key formulas, and the most common mistakes.
+
+.. toctree::
+    :maxdepth: 2
+    :caption: Contents:
+    :glob:
+    :titlesonly:
+
+    Review sheet </Simulation/Tutorials/Simulation and Markov Chains Review Sheet>
