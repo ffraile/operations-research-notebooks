@@ -22,7 +22,7 @@ This section contains some basic tutorials:
     Introduction to Mixed Integer Programming </MIP/tutorials/MIP Intro>
     MIP in Python using PuLP </MIP/tutorials/PuLP and Python MIP Tutorial>
     Transportation Problems </MIP/tutorials/Transportation Problem>
-    Transportation Problems in Python </MIP/Tutorials/Transportation Problem in Python>
+    Transportation Problems in Python </MIP/tutorials/Transportation Problems in Python>
     Graph Theory tutorial </MIP/tutorials/Graph theory>
     Graph Theory tutorial: Routing </MIP/tutorials/Routing example>
     Production Planning Problems </MIP/tutorials/Production Planning Problems>
