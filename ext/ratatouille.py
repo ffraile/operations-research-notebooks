@@ -7,7 +7,7 @@ model = pulp.LpProblem("Maximising profits for Tetravaal", pulp.LpMaximize)
 
 variable_names = ['X1', 'X2']
 
-variables = pulp.LpVariable.dicts("grams of ingredient",
+variables = model.add_variable_dicts("grams of ingredient",
                                      (i for i in variable_names),
                                      lowBound=0,
                                      cat='Continuous')
@@ -43,5 +43,5 @@ for i in range(len(A)):
 A2 = [[1, 1, 1, 1],
       [1, 1, -1, -1]]
     # Solve our problem
-model.solve(solver=pulp.GUROBI(msg = 0))
-print(pulp.LpStatus[model.status])
+stats = model.solve(solver=pulp.GUROBI(msg = 0))
+print(stats.status_str)
