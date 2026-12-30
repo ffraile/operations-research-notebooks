@@ -56,7 +56,7 @@ In this section you can find different Operations Research Problems modeled with
     Bob´s Burger and Pesto's (Normal modeling exercise) </Simulation/Exercises/Bobs Burger and Pestos>
     Distribution of Operators in Workshop Areas (Normal modeling exercise) </Simulation/Exercises/Distribution of Operators in Workshop Areas>
     Replacing a car (Normal modeling exercise) </Simulation/Exercises/Replacing a car>
-    Machine Control System (Hard modeling exercise) </Simulation/Exercises/Replacing a car>
+    Machine Control System (Hard modeling exercise) </Simulation/Exercises/Machine Control System>
     Computer virus threat management (normal modeling exercise) </Simulation/Exercises/Computer virus threat management>
 
 Markov Chain Solved Exercises

@@ -20,8 +20,8 @@ This section contains some basic tutorials:
     Decision Trees </Decision Theory/tutorials/Decision Trees>
     Decision Trees and machine learning </Decision Theory/tutorials/Decision_trees_in_machine_learning>
     Decision Trees with SciKit Learn </Decision Theory/tutorials/Decision_trees_machine_learning_with_SKLearn>
-    Introduction to Game Theory </Game Theory/tutorials/GT Intro>
-    Equilibrium </Game Theory/tutorials/Collaboration and Game Equilibrium>
+    Introduction to Game Theory </Decision Theory/tutorials/GT Intro>
+    Equilibrium </Decision Theory/tutorials/Collaboration and Game Equilibrium>
 
 Decision Theory Exercises
 __________
