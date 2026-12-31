@@ -18,10 +18,13 @@ This section contains some basic tutorials:
     Graphic Solution in Python </CLP/tutorials/graphic-solution-extended>
     Interactive Graphic Solution </CLP/tutorials/Graphic solution interactive>
     Duality </CLP/tutorials/Duality>
+    Animating the dual </CLP/tutorials/Animating Duality>
     Simplex, Graphic explanation </CLP/tutorials/Simplex Graphic explanation>
+    Animating the ratio test </CLP/tutorials/Animating the Ratio Test>
     Simplex, Interactive Tableau </CLP/tutorials/Simplex - Interactive Tableau>
     Sensitivity - Algebraic explanation </CLP/tutorials/Sensitivity - Algebraic explanation>
     Interactive Sensitivity Analysis </CLP/tutorials/Sensitivity analysis interactive>
+    Animating a shadow price </CLP/tutorials/Animating Shadow Prices>
 
 Exercises
 __________

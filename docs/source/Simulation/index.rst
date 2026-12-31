@@ -11,7 +11,9 @@ __________
     :titlesonly:
 
     Introduction to Simulation </Simulation/Tutorials/Intro to Simulation>
+    Animating a Monte Carlo simulation </Simulation/Tutorials/Animating a Monte Carlo Simulation>
     Introduction to Markov chains </Simulation/Tutorials/Intro to Markov Chains>
+    Animating a Markov chain </Simulation/Tutorials/Animating a Markov Chain>
 
 
 

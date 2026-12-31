@@ -19,9 +19,11 @@ This section contains some basic tutorials:
     Introduction to Decision Theory </Decision Theory/tutorials/DT Intro>
     Decision Trees </Decision Theory/tutorials/Decision Trees>
     Decision Trees and machine learning </Decision Theory/tutorials/Decision_trees_in_machine_learning>
+    Animating a data split </Decision Theory/tutorials/Animating a Data Split>
     Decision Trees with SciKit Learn </Decision Theory/tutorials/Decision_trees_machine_learning_with_SKLearn>
     Introduction to Game Theory </Decision Theory/tutorials/GT Intro>
     Equilibrium </Decision Theory/tutorials/Collaboration and Game Equilibrium>
+    Animating a mixed strategy </Decision Theory/tutorials/Animating Mixed Strategies>
 
 Decision Theory Exercises
 __________
