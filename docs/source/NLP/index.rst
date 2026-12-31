@@ -19,6 +19,7 @@ This section contains some basic tutorials:
     Interactive Gradient Descent </NLP/tutorials/Interactive Gradient Descent>
     Animating gradient descent </NLP/tutorials/Animating Gradient Descent>
     Constrained NLP </NLP/tutorials/Constrained NLP>
+    Animating a Kuhn-Tucker multiplier </NLP/tutorials/Animating Kuhn-Tucker>
     Introduction to machine learning </NLP/tutorials/Introduction to Machine Learning>
     Quadratic Optimization and Machine Learning </NLP/tutorials/Quadratic Optimization>
     Support Vector Machines </NLP/tutorials/Machine_learning_classification_as_a_constrained_quadratic_optimization_problem>

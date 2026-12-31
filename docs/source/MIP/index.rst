@@ -18,6 +18,7 @@ This section contains some basic tutorials:
     Introduction to Combinatorial Optimization </MIP/tutorials/CO Intro>
     Algorithm Efficiency Assessment</MIP/tutorials/Nasty_factorial>
     Genetic Algorithms</MIP/tutorials/genetic algorithms>
+    Animating a genetic algorithm </MIP/tutorials/Animating a Genetic Algorithm>
     Solving Sudoku's with a Genetic Algorithm </MIP/tutorials/sudoku GA>
     Introduction to Mixed Integer Programming </MIP/tutorials/MIP Intro>
     Animating branch and bound </MIP/tutorials/Animating Branch and Bound>
@@ -25,6 +26,7 @@ This section contains some basic tutorials:
     Transportation Problems </MIP/tutorials/Transportation Problem>
     Transportation Problems in Python </MIP/tutorials/Transportation Problems in Python>
     Graph Theory tutorial </MIP/tutorials/Graph theory>
+    Animating the shortest path </MIP/tutorials/Animating the Shortest Path>
     Graph Theory tutorial: Routing </MIP/tutorials/Routing example>
     Production Planning Problems </MIP/tutorials/Production Planning Problems>
 
