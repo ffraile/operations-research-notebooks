@@ -20,6 +20,7 @@ This section contains some basic tutorials:
     Genetic Algorithms</MIP/tutorials/genetic algorithms>
     Solving Sudoku's with a Genetic Algorithm </MIP/tutorials/sudoku GA>
     Introduction to Mixed Integer Programming </MIP/tutorials/MIP Intro>
+    Animating branch and bound </MIP/tutorials/Animating Branch and Bound>
     MIP in Python using PuLP </MIP/tutorials/PuLP and Python MIP Tutorial>
     Transportation Problems </MIP/tutorials/Transportation Problem>
     Transportation Problems in Python </MIP/tutorials/Transportation Problems in Python>
